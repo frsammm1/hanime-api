@@ -40,6 +40,20 @@ start the server!
 $ node src/app.js #or node .
 ```
 
+### Telegram Bot Deployment (Heroku/Docker)
+
+This repository now includes a powerful Advanced Hanime Video Downloader Telegram Bot that works seamlessly with the API. It features high-quality UI/UX, fast downloads, splits videos > 2GB (with proper thumbnails/durations), and adds your bot username watermark in captions!
+
+**Set the following Environment Variables:**
+- `API_ID`: Your Telegram API ID.
+- `API_HASH`: Your Telegram API Hash.
+- `BOT_TOKEN`: Your Telegram Bot Token.
+
+You can edit `vars.py` or set them directly on your Heroku Dashboard.
+
+#### Heroku
+Deploy using Docker or by connecting this repository to Heroku directly. Heroku will automatically pick up the variables configured in your settings dashboard.
+
 ### Docker
 Docker image is available at [Docker Hub]([https://hub.docker.com/r/shaandev/hanime]).
 
@@ -47,9 +61,9 @@ run the following command to pull and run the docker image.
 
 ```sh
 $ docker pull shaandev/hanime
-$ docker run -p 3000:3000 shaandev/hanime
+$ docker run -p 3000:3000 -e API_ID="your_api_id" -e API_HASH="your_api_hash" -e BOT_TOKEN="your_bot_token" shaandev/hanime
 ```
-This will start the server on port 3000. You can access the server at http://localhost:3000/, And can change the port by changing the -p option to `-p <port>:3000`.
+This will start the server on port 3000 and the Telegram bot. You can access the server at http://localhost:3000/, And can change the port by changing the -p option to `-p <port>:3000`.
 
 You can add `-d` flag to run the server in detached mode.
 
