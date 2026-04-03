@@ -1,0 +1,16 @@
+Server is running on port 3000
+Error: Error fetching data: Request failed with status code 404
+    at jsongen (/app/src/app.js:18:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getVideo (/app/src/app.js:46:21)
+    at async /app/src/app.js:102:22
+Error: Error fetching data: Request failed with status code 500
+    at jsongen (/app/src/app.js:18:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getTrending (/app/src/app.js:31:19)
+    at async /app/src/app.js:112:22
+Error: Error fetching data: Request failed with status code 404
+    at jsongen (/app/src/app.js:18:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async getVideo (/app/src/app.js:46:21)
+    at async /app/src/app.js:102:22

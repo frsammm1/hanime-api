@@ -1,0 +1,6 @@
+pyrogram
+TgCrypto
+aiohttp
+hachoir
+requests
+nest_asyncio
